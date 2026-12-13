@@ -1,0 +1,55 @@
+{
+  "_comment": "Multi-Cloud microservices config for Azure, Render, and Oracle Cloud endpoints",
+  "services": [
+   
+    {
+      "id": "microservice-24",
+      "name": "microservice-24",
+      "base_url": "https://microservice-24.purplerock-65a942d2.canadacentral.azurecontainerapps.io",
+      "platform": "azure",
+      "enabled": true,
+      "status": "healthy",
+      "last_checked": "2026-10-17T13:11:15"
+    },
+    {
+      "id": "oracle-microservice-1",
+      "name": "oracle-microservice-1",
+      "base_url": "http://130.210.9.120:8080",
+      "platform": "oracle",
+      "enabled": true,
+      "status": "healthy",
+      "last_checked": "2026-10-19T11:34:02"
+    },
+    {
+      "id": "microservice-21",
+      "name": "microservice-21",
+      "base_url": "https://microservice-21.purplerock-65a942d2.canadacentral.azurecontainerapps.io",
+      "platform": "azure",
+      "enabled": true
+    },
+     {
+      "id": "microservice-22",
+      "name": "microservice-22",
+      "base_url": "https://microservice-22.purplerock-65a942d2.canadacentral.azurecontainerapps.io",
+       "platform": "azure",
+      "enabled": true,
+      "status": "healthy"
+    },
+    {
+      "id": "microservice-25",
+      "name": "microservice-25",
+      "base_url": "https://microservice-25.purplerock-65a942d2.canadacentral.azurecontainerapps.io",
+       "platform": "azure",
+      "enabled": true,
+      "status": "healthy"
+    },
+    {
+      "id": "microservice-23",
+      "name": "microservice-23",
+      "base_url": "https://microservice-23.purplerock-65a942d2.canadacentral.azurecontainerapps.io",
+      "platform": "azure",
+      "enabled": true,
+      "status": "healthy"
+    }
+  ]
+}

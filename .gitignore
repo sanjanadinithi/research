@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+.venv-*/
+venv*/
+**/site-packages/
+**/dist-info/
+
+# JavaScript
+node_modules/
+dist/
+dist-ssr/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Generated models and data
+*.pkl
+*.joblib
+*.bin
+cpu_spike_predictor/data/processed/
+cpu_spike_predictor/outputs/
+component1/output/
+MUP/data/
+MUP/logs/
+!MUP/logs/comparison_results.csv
+!MUP/logs/compare.log
+!MUP/logs/lopo_results.csv
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
